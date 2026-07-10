@@ -5,7 +5,7 @@ About Me
 
 I am a cybersecurity professional focused on Security Operations, Incident Response, and Cyber Risk Management. I enjoy helping organizations understand cyber risk from both technical and business perspectives while continuously improving my defensive security skills through hands-on projects and research.
 
-Current Focus
+➡ Current Focus
 
 Security Operations (SOC)
 
@@ -21,7 +21,7 @@ Operational Resilience
 
 Vulnerability assessment
 
-Certifications
+➡ Certifications
 
 CEH
 
