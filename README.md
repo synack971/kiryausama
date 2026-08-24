@@ -41,7 +41,7 @@ Featured Projects
 
 ➡ Ransomware Incident Response Plan
 
-➡ Logistics SME Risk Assessment
+➡ SME Risk Assessment
 
 Find Me
 
